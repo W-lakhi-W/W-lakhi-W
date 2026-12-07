@@ -25,7 +25,7 @@ I build practical web applications and AI-powered tools, from polished React int
 | [Agentic RAG](https://github.com/W-lakhi-W/agentic_rag) · [Frontend](https://github.com/W-lakhi-W/agentic_rag_frontend) · [Live app](https://agentic-rag-frontend-beta.vercel.app) | Ask questions about uploaded PDFs with document-grounded answers and saved chats. | FastAPI, React, PostgreSQL, Chroma |
 | [Scribbly](https://github.com/W-lakhi-W/Scribbly) · [Live app](https://scribbly-zeta.vercel.app) | A blogging platform for discovering, publishing, and managing posts. | React, Django REST Framework, PostgreSQL |
 | [Instabid.lol](https://github.com/W-lakhi-W/instabid.lol) · [Live app](https://instabidlol.vercel.app) | Explore rankings and claim leaderboard positions. | React, Django, Razorpay |
-| [PrimeCart](https://github.com/W-lakhi-W/PrimeCart) | An e-commerce storefront with product browsing, cart, wishlist, and order flows. | React, Django REST Framework |
+| [PrimeCart](https://github.com/W-lakhi-W/PrimeCart) · [Live app](https://prime-cart-frontend.vercel.app) | An e-commerce storefront with product browsing, cart, wishlist, and order flows. | React, Django REST Framework |
 
 ## Tech I work with
 
