@@ -1,8 +1,14 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,100:1D4ED8&amp;height=160&amp;section=header&amp;animation=fadeIn" alt="Animated blue wave banner" />
+</p>
+
 <div align="center">
 
 # Lakhwinder Singh
 
-### Full-Stack Developer · AI & RAG Builder
+<p>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=2563EB&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=48&amp;lines=Full-Stack+Developer;AI+%26+RAG+Builder;Building+ideas+into+reliable+products" alt="Animated text: Full-Stack Developer, AI and RAG Builder, building ideas into reliable products" />
+</p>
 
 I build practical web applications and AI-powered tools, from polished React interfaces to production-ready APIs.
 
