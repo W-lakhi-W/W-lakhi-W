@@ -41,7 +41,3 @@ I build practical web applications and AI-powered tools, from polished React int
 **Data & AI:** PostgreSQL, SQLite, Chroma, retrieval-augmented generation  
 **Deployment:** Vercel
 
-## Find me
-
-For project questions or collaboration, reach out through [GitHub](https://github.com/W-lakhi-W).
-
